@@ -1,0 +1,100 @@
+<svg width="900" height="220" viewBox="0 0 900 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="900" y2="220" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050A14"/>
+      <stop offset="55%" stop-color="#0B1628"/>
+      <stop offset="100%" stop-color="#111C2E"/>
+    </linearGradient>
+    <linearGradient id="topAccent" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#080F1D" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#6CCFE0"/>
+      <stop offset="68%" stop-color="#D99A50"/>
+      <stop offset="100%" stop-color="#080F1D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="earthGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#6CCFE0" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#2563EB" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#080F1D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="planet" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#0A1628"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#6CCFE0" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, 'Cascadia Code', 'Fira Code', Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.2; }
+    }
+    @keyframes scan {
+      0% { transform: translateY(0px); opacity: 0.14; }
+      50% { opacity: 0.28; }
+      100% { transform: translateY(216px); opacity: 0.14; }
+    }
+    .blink { animation: pulse 2.2s ease-in-out infinite; }
+    .star1 { animation: twinkle 3.1s ease-in-out infinite; }
+    .star2 { animation: twinkle 4.3s ease-in-out infinite; }
+    .scanline { animation: scan 7s linear infinite; }
+  </style>
+
+  <!-- Frame & Deep Space Background -->
+  <rect x="1" y="1" width="898" height="218" rx="10" fill="url(#bg)" stroke="#223045" stroke-width="1.5"/>
+  <rect x="2" y="2" width="896" height="216" rx="9" fill="url(#grid)"/>
+  <rect x="0" y="1" width="900" height="2.5" fill="url(#topAccent)"/>
+
+  <!-- Subtle Scanline -->
+  <rect class="scanline" x="2" y="0" width="896" height="2" fill="#6CCFE0" opacity="0.18"/>
+
+  <!-- Stars -->
+  <circle class="star1" cx="615" cy="42" r="1.4" fill="#E4E9EF"/>
+  <circle class="star2" cx="660" cy="78" r="1.1" fill="#6CCFE0"/>
+  <circle class="star1" cx="725" cy="30" r="1.6" fill="#D99A50"/>
+  <circle class="star2" cx="842" cy="52" r="1.3" fill="#E4E9EF"/>
+  <circle class="star1" cx="635" cy="176" r="1.2" fill="#E4E9EF"/>
+  <circle class="star2" cx="855" cy="168" r="1.5" fill="#6CCFE0"/>
+  <circle class="star1" cx="565" cy="190" r="1.1" fill="#D99A50"/>
+
+  <!-- Orbital Planet & Ring (Right Side) -->
+  <circle cx="755" cy="112" r="92" fill="url(#earthGlow)"/>
+  <ellipse cx="755" cy="112" rx="84" ry="26" transform="rotate(-16 755 112)" stroke="#6CCFE0" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 4"/>
+  <circle cx="755" cy="112" r="46" fill="url(#planet)" stroke="#6CCFE0" stroke-opacity="0.45" stroke-width="1.2"/>
+  <path d="M 728 96 Q 748 88 766 100 Q 778 108 770 122 Q 752 132 736 122 Z" fill="#4ADE80" fill-opacity="0.22"/>
+  <path d="M 760 80 Q 782 86 792 104 Q 780 112 768 102 Z" fill="#6CCFE0" fill-opacity="0.18"/>
+  <!-- Orbiting Satellite Dot -->
+  <circle class="blink" cx="835" cy="90" r="4" fill="#D99A50"/>
+  <circle cx="835" cy="90" r="8" stroke="#D99A50" stroke-opacity="0.4" stroke-width="1"/>
+
+  <!-- Top Telemetry Bar -->
+  <circle class="blink" cx="38" cy="36" r="4.5" fill="#4ADE80"/>
+  <text x="52" y="40" fill="#6CCFE0" font-size="11.5" letter-spacing="2" class="mono">ORBITAL STATION // SM586_SHIFT_01 // ALT 408 KM</text>
+
+  <!-- Main Heading -->
+  <text x="34" y="96" fill="#F1F5F9" font-size="38" font-weight="700" letter-spacing="1" class="sans">Ekky Hadits Firdaus</text>
+
+  <!-- Callsign & Role -->
+  <text x="36" y="128" fill="#D99A50" font-size="15.5" font-weight="600" letter-spacing="0.8" class="mono">@SpaceMan586  ·  Informatics Student &amp; Full-Stack Developer</text>
+
+  <!-- Tagline -->
+  <text x="36" y="158" fill="#94A3B8" font-size="13.5" class="sans">Building interactive web apps, full-stack CMS platforms &amp; developer tools from Depok, Indonesia.</text>
+
+  <!-- Bottom Status Pills -->
+  <rect x="36" y="176" width="178" height="24" rx="4" fill="#0F1D32" stroke="#243B55" stroke-width="1"/>
+  <text x="48" y="192" fill="#6CCFE0" font-size="11" class="mono">▸ spaceman586-studio.my.id</text>
+
+  <rect x="224" y="176" width="152" height="24" rx="4" fill="#0F1D32" stroke="#243B55" stroke-width="1"/>
+  <text x="236" y="192" fill="#4ADE80" font-size="11" class="mono">● STATUS: BUILDING</text>
+
+  <rect x="386" y="176" width="194" height="24" rx="4" fill="#0F1D32" stroke="#243B55" stroke-width="1"/>
+  <text x="398" y="192" fill="#D99A50" font-size="11" class="mono">UNIVERSITAS GUNADARMA</text>
+</svg>

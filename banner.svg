@@ -83,10 +83,10 @@
   <text x="34" y="96" fill="#F1F5F9" font-size="38" font-weight="700" letter-spacing="1" class="sans">Ekky Hadits Firdaus</text>
 
   <!-- Callsign & Role -->
-  <text x="36" y="128" fill="#D99A50" font-size="15.5" font-weight="600" letter-spacing="0.8" class="mono">@SpaceMan586  ·  Informatics Student &amp; Full-Stack Developer</text>
+  <text x="36" y="128" fill="#D99A50" font-size="15.5" font-weight="600" letter-spacing="0.8" class="mono">@SpaceMan586  ·  Informatics Graduate (S.Kom.) &amp; Full-Stack Developer</text>
 
   <!-- Tagline -->
-  <text x="36" y="158" fill="#94A3B8" font-size="13.5" class="sans">Building interactive web apps, full-stack CMS platforms &amp; developer tools from Depok, Indonesia.</text>
+  <text x="36" y="158" fill="#94A3B8" font-size="13.5" class="sans">Full-stack web apps, developer tools &amp; IT infrastructure · Universitas Gunadarma (GPA 3.45/4.00)</text>
 
   <!-- Bottom Status Pills -->
   <rect x="36" y="176" width="178" height="24" rx="4" fill="#0F1D32" stroke="#243B55" stroke-width="1"/>

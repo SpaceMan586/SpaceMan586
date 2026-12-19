@@ -20,23 +20,24 @@
 
 ### `> OPERATOR_LOG`
 
-Informatics student at **Universitas Gunadarma** (`2022–2026`, GPA `3.45/4.00`) and Laboratory Assistant at **LePKom**. I enjoy building full-stack web applications, interactive UIs, static analysis tools, and self-hosted infrastructure.
+**Informatics Graduate (S.Kom., GPA 3.45/4.00)** from **Universitas Gunadarma** (`2022–2026`) with hands-on experience in full-stack software development, laboratory instruction (**LePKom Laboratory Assistant**, Feb 2025 – Sep 2026), and IT support (Windows/Ubuntu Linux, hardware upgrades, TCP/IP networking).
 
-- **Currently running:** [SpaceMan586 Studio](https://www.spaceman586-studio.my.id) — an interactive orbital observation station portfolio backed by self-hosted PocketBase, Caddy, Cloudflare, and Vercel.
-- **What I build:** React & Next.js apps, TypeScript frontends, Python analysis engines, and Linux/Docker/VPS setups.
-- **Beyond code:** Led business & sponsorship for **JavaKnight** (FIRST Robotics Competition), helping raise IDR 75M for the team.
+- **Flagship Portfolio:** [SpaceMan586 Studio](https://www.spaceman586-studio.my.id) — an interactive orbital observation station portfolio backed by self-hosted PocketBase, Caddy, Cloudflare, and Vercel.
+- **Leadership:** Lead Programmer for two SME web apps (`SAYA.GGH` & `Hijrah Salon`), and Business Team Leader for **JavaKnight** (FIRST Robotics Competition), helping raise **IDR 75M** for the team.
+- **Certifications:** **15 verified certificates** across Database & SQL (`5`), Frontend (`4`), Backend (`3`), and UI/UX & Assessment (`3`) — all viewable at [spaceman586-studio.my.id](https://www.spaceman586-studio.my.id).
 
 ---
 
 ### `> FEATURED_MISSIONS`
 
-| Project | Stack | What it does | Links |
+| Project | Role & Stack | Highlights | Links |
 | :--- | :--- | :--- | :--- |
-| **[SpaceMan586 Studio](https://www.spaceman586-studio.my.id)** | React · TypeScript · Tailwind · PocketBase · Caddy | Interactive orbital command-deck portfolio with CCTV project feeds, custom CMS dashboard, and self-hosted backend. | [Live Site](https://www.spaceman586-studio.my.id) |
-| **[SAYA.GGH](https://github.com/SpaceMan586/SAYA.GGH)** | Next.js 15 · React 19 · TypeScript · Supabase · Gemini API | Bilingual (ID/EN) architecture & design portfolio with admin CMS, WebP media pipeline, and AI/admin live chat. | [Repo](https://github.com/SpaceMan586/SAYA.GGH) · [Demo](https://saya-ggh.vercel.app/) |
-| **[CodeAtlas](https://github.com/SpaceMan586/CodeAtlas)** | Python · Flask · NetworkX · React · Cytoscape.js | Static AST software architecture explorer with call-graph tracing and interactive 2D dependency visualization. | [Repo](https://github.com/SpaceMan586/CodeAtlas) |
-| **[Hijrah Salon](https://github.com/SpaceMan586/Hijrah-Salon)** | React · TypeScript · Tailwind · Supabase | Service catalog, digital booking, order tracking, and role-based CRUD admin dashboard for a local salon. | [Repo](https://github.com/SpaceMan586/Hijrah-Salon) · [Demo](https://hijrah-salon.vercel.app/) |
-| **[MySkill Archive](https://github.com/SpaceMan586/myskill-projects)** | HTML · CSS · JavaScript · GitHub Pages | Curated web development practice apps (Weekly To-Do List, CSS Profile) and verified certificates portal. | [Repo](https://github.com/SpaceMan586/myskill-projects) · [Demo](https://spaceman586.github.io/myskill-projects/) |
+| **[SpaceMan586 Studio](https://www.spaceman586-studio.my.id)** | Solo · React 19 · TypeScript · Tailwind · PocketBase · Caddy | Interactive orbital command-deck portfolio with CCTV project feeds, division-grouped PDF certificate viewer, and custom PocketBase CMS. | [Live Site](https://www.spaceman586-studio.my.id) |
+| **[SAYA.GGH](https://github.com/SpaceMan586/SAYA.GGH)** | Lead Programmer · Next.js 15 · React 19 · TypeScript · Supabase · Gemini API | Bilingual (ID/EN) architecture & design portfolio with Supabase Auth/RLS CMS, client-side WebP uploads, and AI/admin live chat. | [Repo](https://github.com/SpaceMan586/SAYA.GGH) · [Demo](https://saya-ggh.vercel.app/) |
+| **[CodeAtlas](https://github.com/SpaceMan586/CodeAtlas)** | Solo · Python · Flask · NetworkX · React · Cytoscape.js | Static AST software architecture explorer with NetworkX MultiDiGraph call tracing, Function Search, and 2D Cytoscape.js visualization. | [Repo](https://github.com/SpaceMan586/CodeAtlas) |
+| **[Hijrah Salon](https://github.com/SpaceMan586/Hijrah-Salon)** | Lead Programmer · React · TypeScript · Tailwind · Supabase | Digital service catalog, booking & order tracking, simulated payment workflow, and role-based CRUD admin dashboard. | [Repo](https://github.com/SpaceMan586/Hijrah-Salon) · [Demo](https://hijrah-salon.vercel.app/) |
+| **Multi-User Password Vault** | Thesis Project · Python · Tkinter · SQLite · AES-256-GCM · SHA-256 | Desktop multi-user password storage with AES-256-GCM encryption and hash-based LSB image steganography (Linear Probing; 100% test pass rate). | *Thesis* |
+| **[MySkill Archive](https://github.com/SpaceMan586/myskill-projects)** | Solo · HTML · CSS · JavaScript · GitHub Pages | Curated MySkill Web Development practice apps (Weekly To-Do List, CSS Profile) and verified certificates portal. | [Repo](https://github.com/SpaceMan586/myskill-projects) · [Demo](https://spaceman586.github.io/myskill-projects/) |
 
 ---
 

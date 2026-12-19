@@ -40,16 +40,10 @@ Informatics student at **Universitas Gunadarma** (`2022–2026`, GPA `3.45/4.00`
 
 ---
 
-### `> TECH_STACK`
+### `> LANGUAGES`
 
 <p>
-  <img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,html,css,mysql,sqlite" alt="Languages & Databases" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,flask,supabase,mongodb,express" alt="Frameworks & Backends" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,github,vscode,postman,vercel,cloudflare" alt="Systems, Tools & Cloud" />
+  <img src="https://skillicons.dev/icons?i=ts,js,py,java,cs,html,css" alt="Programming Languages" />
 </p>
 
 ---
